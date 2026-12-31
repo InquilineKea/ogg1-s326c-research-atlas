@@ -1,0 +1,6 @@
+NGL Viewer 2.5.0: locally vendored official package dist/ngl.js
+Source: https://www.npmjs.com/package/ngl/v/2.5.0
+Repository: https://github.com/nglviewer/ngl
+Bundle SHA-256: ceab08a04b246cd4ba799749fce0a822c370e34b7366a3c090530ea5e8d48507
+NGL MIT license and license notices for bundled third-party libraries included in this directory.
+The static viewer is loaded locally. No user molecular data are sent to npm or a CDN.

@@ -1,0 +1,526 @@
+[
+  {
+    "id": "10MN",
+    "title": "Crystal structure of human OGG1 (WT) in a product bound state in the presence of the agonist F51",
+    "role": "F51 DNA-product-state reference (experimental)",
+    "kind": "experimental",
+    "chains": [
+      {
+        "chain": "A",
+        "observed": 317,
+        "start": 9,
+        "end": 325,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      }
+    ],
+    "hetero": {
+      "A1C6T": 12,
+      "A1C6R": 23,
+      "A1C6S": 7
+    },
+    "file": "data/structures/10MN.cif",
+    "bytes": 655081,
+    "sha256": "6316eafe8e6be00da5d57cfcf18ae0bac7139164973934d458eac47b4f07bfb8",
+    "source": "https://www.rcsb.org/structure/10MN"
+  },
+  {
+    "id": "1EBM",
+    "title": "CRYSTAL STRUCTURE OF THE HUMAN 8-OXOGUANINE GLYCOSYLASE (HOGG1) BOUND TO A SUBSTRATE OLIGONUCLEOTIDE",
+    "role": "8-oxoG substrate recognition (experimental)",
+    "kind": "experimental",
+    "chains": [
+      {
+        "chain": "A",
+        "observed": 314,
+        "start": 9,
+        "end": 325,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "GLN",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      }
+    ],
+    "hetero": {
+      "8OG": 23,
+      "CA": 1
+    },
+    "file": "data/structures/1EBM.pdb",
+    "bytes": 299376,
+    "sha256": "1a6e3cf96700a88e73d7a47c9388bc9f9c57f1b7090995eb9a8b55519c4d8196",
+    "source": "https://www.rcsb.org/structure/1EBM"
+  },
+  {
+    "id": "6RLW",
+    "title": "Structure of the human 8-oxoguanine DNA Glycosylase hOGG1 in complex with inhibitor TH5487",
+    "role": "TH5487 DNA-binding inhibitor (experimental)",
+    "kind": "experimental",
+    "chains": [
+      {
+        "chain": "AAA",
+        "observed": 314,
+        "start": 11,
+        "end": 327,
+        "res326": "SER",
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE",
+          "326": "SER"
+        }
+      },
+      {
+        "chain": "BBB",
+        "observed": 310,
+        "start": 11,
+        "end": 325,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      },
+      {
+        "chain": "CCC",
+        "observed": 303,
+        "start": 11,
+        "end": 323,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      },
+      {
+        "chain": "DDD",
+        "observed": 304,
+        "start": 11,
+        "end": 323,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      },
+      {
+        "chain": "EEE",
+        "observed": 312,
+        "start": 11,
+        "end": 326,
+        "res326": "SER",
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE",
+          "326": "SER"
+        }
+      }
+    ],
+    "hetero": {
+      "K8Q": 135
+    },
+    "file": "data/structures/6RLW.cif",
+    "bytes": 1451633,
+    "sha256": "8d47d57ffa2e1c2fe338f6b7c0daad9606b026f12d189ddfdc585f3ced743640",
+    "source": "https://www.rcsb.org/structure/6RLW"
+  },
+  {
+    "id": "7AAA",
+    "title": "CRYSTAL STRUCTURE OF THE CATALYTIC DOMAIN OF HUMAN PARP1 (APO)",
+    "role": "PARP1 catalytic-domain comparator (experimental)",
+    "kind": "experimental",
+    "chains": [
+      {
+        "chain": "A",
+        "observed": 350,
+        "start": 662,
+        "end": 1011,
+        "res326": null,
+        "res762": "ALA",
+        "landmarks": {
+          "762": "ALA"
+        }
+      },
+      {
+        "chain": "B",
+        "observed": 350,
+        "start": 662,
+        "end": 1011,
+        "res326": null,
+        "res762": "ALA",
+        "landmarks": {
+          "762": "ALA"
+        }
+      }
+    ],
+    "hetero": {
+      "SO4": 15,
+      "DMS": 8,
+      "EDO": 4
+    },
+    "file": "data/structures/7AAA.pdb",
+    "bytes": 959931,
+    "sha256": "fc4b742d793e0e7e0618891a4cb43d35db93f31fd7a3e93d15496a3b51af2ef0",
+    "source": "https://www.rcsb.org/structure/7AAA"
+  },
+  {
+    "id": "7AYY",
+    "title": "Structure of the human 8-oxoguanine DNA Glycosylase hOGG1 in complex with activator TH10785",
+    "role": "TH10785 catalytic switch (experimental)",
+    "kind": "experimental",
+    "chains": [
+      {
+        "chain": "AAA",
+        "observed": 305,
+        "start": 11,
+        "end": 324,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      },
+      {
+        "chain": "BBB",
+        "observed": 307,
+        "start": 11,
+        "end": 324,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      },
+      {
+        "chain": "CCC",
+        "observed": 310,
+        "start": 11,
+        "end": 324,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      },
+      {
+        "chain": "DDD",
+        "observed": 304,
+        "start": 11,
+        "end": 324,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      },
+      {
+        "chain": "EEE",
+        "observed": 303,
+        "start": 11,
+        "end": 324,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      }
+    ],
+    "hetero": {
+      "SEQ": 100,
+      "MES": 36,
+      "GOL": 12
+    },
+    "file": "data/structures/7AYY.cif",
+    "bytes": 1448269,
+    "sha256": "27a09619c5a5d6afe31b5af8d489816b6a2e65049257d39ecff47632224f23cb",
+    "source": "https://www.rcsb.org/structure/7AYY"
+  },
+  {
+    "id": "9F8U",
+    "title": "Structure of the mouse 8-oxoguanine DNA Glycosylase mOGG1 in complex with ligand TH7399",
+    "role": "TH7399 organocatalytic benchmark (experimental)",
+    "kind": "experimental",
+    "chains": [
+      {
+        "chain": "A",
+        "observed": 316,
+        "start": 10,
+        "end": 325,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      },
+      {
+        "chain": "B",
+        "observed": 315,
+        "start": 10,
+        "end": 324,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      },
+      {
+        "chain": "C",
+        "observed": 312,
+        "start": 8,
+        "end": 324,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      }
+    ],
+    "hetero": {
+      "A1IBK": 19,
+      "NI": 1,
+      "SO4": 5
+    },
+    "file": "data/structures/9F8U.cif",
+    "bytes": 1647277,
+    "sha256": "b6ce4c15b2fe7f66bd264400eb7ba3c224f12696c477e2ec6f15c23b9884fb16",
+    "source": "https://www.rcsb.org/structure/9F8U"
+  },
+  {
+    "id": "9F8Z",
+    "title": "Structure of the mouse 8-oxoguanine DNA Glycosylase mOGG1 in complex with ligand TH13677",
+    "role": "TH13677 organocatalytic benchmark (experimental)",
+    "kind": "experimental",
+    "chains": [
+      {
+        "chain": "A",
+        "observed": 316,
+        "start": 10,
+        "end": 325,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      },
+      {
+        "chain": "B",
+        "observed": 316,
+        "start": 10,
+        "end": 325,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      },
+      {
+        "chain": "C",
+        "observed": 315,
+        "start": 8,
+        "end": 324,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      }
+    ],
+    "hetero": {
+      "A1IBJ": 60,
+      "NI": 1,
+      "SO4": 5
+    },
+    "file": "data/structures/9F8Z.cif",
+    "bytes": 1654690,
+    "sha256": "8ca15bb84c95e1b43b1bedc8282b39319b3f76f0487ddbc273e70a72672b1d39",
+    "source": "https://www.rcsb.org/structure/9F8Z"
+  },
+  {
+    "id": "9HLF",
+    "title": "Structure of the mouse 8-oxoguanine DNA Glycosylase mOGG1 in complex with ligand TH14445",
+    "role": "Mouse comparator (experimental; not human)",
+    "kind": "experimental",
+    "chains": [
+      {
+        "chain": "A",
+        "observed": 315,
+        "start": 10,
+        "end": 325,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      },
+      {
+        "chain": "B",
+        "observed": 311,
+        "start": 10,
+        "end": 324,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      },
+      {
+        "chain": "C",
+        "observed": 311,
+        "start": 8,
+        "end": 323,
+        "res326": null,
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE"
+        }
+      }
+    ],
+    "hetero": {
+      "A1IVU": 15,
+      "PO4": 5,
+      "NI": 1,
+      "SO4": 5
+    },
+    "file": "data/structures/9HLF.cif",
+    "bytes": 857191,
+    "sha256": "678ed06a7e77df5cf02e5c182ae9700210d34b4f6c2e2290d6efcf58727037ae",
+    "source": "https://www.rcsb.org/structure/9HLF"
+  },
+  {
+    "id": "AF-O15527",
+    "title": "ALPHAFOLD MONOMER V2.0 PREDICTION FOR N-GLYCOSYLASE/DNA LYASE (O15527)",
+    "role": "Full-length OGG1 monomer prediction; tail uncertain",
+    "kind": "prediction",
+    "chains": [
+      {
+        "chain": "A",
+        "observed": 345,
+        "start": 1,
+        "end": 345,
+        "res326": "SER",
+        "res762": null,
+        "landmarks": {
+          "42": "GLY",
+          "249": "LYS",
+          "268": "ASP",
+          "270": "HIS",
+          "315": "GLN",
+          "319": "PHE",
+          "326": "SER"
+        }
+      }
+    ],
+    "hetero": {},
+    "file": "data/structures/AF-O15527.pdb",
+    "bytes": 227690,
+    "sha256": "4382853d492b8bba1e1d40772a8ebaec48a147df4de4a560b63ea438c94c2a2f",
+    "source": "https://alphafold.ebi.ac.uk/entry/O15527"
+  }
+]

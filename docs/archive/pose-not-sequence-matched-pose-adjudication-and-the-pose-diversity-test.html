@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pose, not sequence: matched-pose adjudication and the pose-diversity test · OGG1 Research Atlas</title><meta name="description" content="Source-linked OGG1 molecular repair research and its limits."><link rel="stylesheet" href="../atlas.css"></head><body><header><a class="brand" href="../index.html"><i>◉</i><span>OGG1 <b>S326C</b><small>OXIDATIVE DNA REPAIR ATLAS</small></span></a><nav><a href="../structure-station.html">Structure station</a><a href="../results.html">Campaign results</a><a href="../bunsen.html">Bunsen evidence</a><a href="../archive.html">Full notebook</a></nav></header><main><article class="paper"><div class="eyebrow">WORDPRESS NOTEBOOK · 2026-12-02</div><h1>Pose, not sequence: matched-pose adjudication and the pose-diversity test</h1><p class="source">Original published copy: <a href="https://ogg1s326c.wordpress.com/2026/12/02/pose-not-sequence-matched-pose-adjudication-and-the-pose-diversity-test/">WordPress source ↗</a> · <a href="../archive.html">All 18 records</a></p><div class="original"><p><strong>Research notebook · December 2, 2026 · Pose-diversity round in progress (7 of 8 cells complete)</strong></p>
+<p>This update reports the completed reciprocal-mutation (matched-pose) adjudication for the OGG1–PARP1 BRCT fragment and the first results of its predeclared falsifier, a pose-diversity round on two new shared starting poses. No binding affinity, catalytic activity, or DNA-context effect has been measured: every simulation here is a protein-only BRCT fragment (PARP1 residues 385–524) with OGG1, 250 ps per cell, and graph/contact statistics are descriptive, not affinities.</p>
+<h2>The reciprocal design</h2>
+<p>The original extended simulations compared one WT trajectory against one S326C trajectory, each from its own starting pose, and showed +74.5% more interchain contacts at 8 Å for S326C. That contrast confounds sequence with starting geometry. The reciprocal experiment removes the confound: two starting poses (WT-derived and S326C-derived), each populated with both sequences by side-chain editing at residue 326, at two seeds (317 and 719) — eight independent preparations, identical protocol. Replicas, not frames, are the inferential units.</p>
+<h2>Matched-pose adjudication: the +74.5% was the pose</h2>
+<p>All eight cells completed and passed QA (50 frames per cell; residue 326 verified SER in WT cells and CYS in S326C cells). In the factorial decomposition of mean 8 Å interchain contacts, the pose main effect is −82.4 contacts against a mutation main effect of −3.57 (effect-to-variation ratios 5.36 vs 0.63). Within-pose S326C−WT deltas are near zero and sign-inconsistent: −11.94 and −2.04 in the WT pose (seeds 317, 719), +0.24 and −0.54 in the S326C pose. The verdict under the predeclared rules is H_pose for every primary metric: starting geometry, not the S326C substitution, accounts for essentially all of the original unmatched contrast. A quality-diversity sweep over 432 operator configurations (cutoffs, graph weightings, Laplacian normalizations, diffusion times, shrinkage, coarse-graining) found no operator configuration with a robust sequence signature. Recommendation recorded at the time: do not extend this 2×2 or add seeds to it; the next discriminating spend is pose diversity.</p>
+<h2>Pose-diversity round: two new shared poses</h2>
+<p>The new poses are the endpoints of the original extended trajectories (WT endpoint at 5.73 ns of accumulated sampling, 8 Å contacts 107 in the endpoint frame; S326C endpoint at 5.37 ns, 171 contacts; Cα RMSD between the two endpoint poses 5.58 Å). Each was run with both sequences at seeds 317 and 719, same 250 ps protocol, on GCP CPU after GPU capacity routes failed. Seven of eight cells are complete and QA-passed; the final cell (S326C-endpoint pose, S326C sequence, seed 719) is still running. Mean interchain contacts at 8 Å, full 50 frames:</p>
+<table>
+<thead>
+<tr>
+<th>Starting pose</th>
+<th>Seed</th>
+<th>WT</th>
+<th>S326C</th>
+<th>S326C − WT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WT model 0</td>
+<td>317</td>
+<td>134.94</td>
+<td>123.00</td>
+<td>−11.94</td>
+</tr>
+<tr>
+<td>WT model 0</td>
+<td>719</td>
+<td>140.12</td>
+<td>138.08</td>
+<td>−2.04</td>
+</tr>
+<tr>
+<td>S326C model 0</td>
+<td>317</td>
+<td>223.84</td>
+<td>224.08</td>
+<td>+0.24</td>
+</tr>
+<tr>
+<td>S326C model 0</td>
+<td>719</td>
+<td>209.18</td>
+<td>208.64</td>
+<td>−0.54</td>
+</tr>
+<tr>
+<td>WT endpoint</td>
+<td>317</td>
+<td>118.08</td>
+<td>120.80</td>
+<td>+2.72</td>
+</tr>
+<tr>
+<td>WT endpoint</td>
+<td>719</td>
+<td>118.08</td>
+<td>114.50</td>
+<td>−3.58</td>
+</tr>
+<tr>
+<td>S326C endpoint</td>
+<td>317</td>
+<td>187.12</td>
+<td>196.28</td>
+<td>+9.16</td>
+</tr>
+<tr>
+<td>S326C endpoint</td>
+<td>719</td>
+<td>189.76</td>
+<td>running</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>Pose means span 117.9 (WT endpoint) to 216.4 (S326C model 0) contacts — a range of 98.6 — while the seven available within-pose mutation deltas average −0.9 contacts and flip sign across seeds in two of the three complete pose pairs. The same pattern appears in geometry: the nearest distance from residue 326 to the BRCT chain is 5.7–6.2 Å in both S326C-origin poses and 11.1–13.0 Å in both WT-origin poses, regardless of which sequence is actually in the box. The distance tracks where the pose came from, not what residue 326 is.</p>
+<h2>What would falsify the idea?</h2>
+<p>H_pose would fall if a new shared pose showed a within-pose S326C−WT delta that is large, the same sign at both seeds, and clearly larger than chunk-to-chunk variation — the pattern the original unmatched comparison appeared to show. No pose tested so far shows it: the largest single delta (+9.16, S326C endpoint, seed 317) is 1.67× its block standard deviation and awaits its seed-719 pair, and the WT-endpoint pose flips sign between seeds (+2.72, −3.58). Conversely, a genuine sequence effect hidden by these poses would need to appear consistently in poses not derived from either original trajectory.</p>
+<h2>Honest limit</h2>
+<p>These are 250 ps exploratory NVT cells from a short, non-equilibrium protocol, two seeds per cell, one protein fragment without DNA, cofactors, or the full-length proteins. Pose means computed over the available seeds for the S326C-endpoint pose will shift slightly when the final cell lands. Nothing here estimates binding, pathogenicity, or therapeutic relevance; the claim is narrower and, we think, more useful: in this system, at this sampling, starting geometry is the first-order variable and any S326C-specific dynamical signature is at most second-order.</p>
+<h2>Status and next decision</h2>
+<p>Running: the final pose-diversity cell (S326C endpoint, S326C sequence, seed 719) on GCP CPU; when it completes, the combined four-pose factorial will be finalized and this post updated. Not started, by decision: any extension or added seeds for the original 2×2 design — the adjudication says that spend does not discriminate. Next discriminating step, if any, is new independently-derived shared poses, evaluated with both sequences in each, under the same predeclared rules.</p>
+</div><aside class="pingback" id="comment-3"><b>Original public pingback</b> · 2026-12-04<p><p>[…] a separate fragment-only experiment, not a four-condition full-length interaction contrast. Earlier reciprocal-pose work likewise found starting geometry dominating apparent sequence effects. Do not use additional […]</p>
+</p><a href="https://ogg1s326c.wordpress.com/2026/12/02/pose-not-sequence-matched-pose-adjudication-and-the-pose-diversity-test/comment-page-1/#comment-3">Original pingback ↗</a></aside></article></main><footer>Independent computational research notebook · Mechanistic hypotheses, not clinical evidence. <a href="https://ogg1s326c.wordpress.com/">Original WordPress atlas</a> · <a href="https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/">NQO1 companion atlas</a></footer></body></html>

@@ -1,0 +1,20 @@
+{
+  "6RLW_ser326_OG_to_TH5487_Br": [
+    {
+      "chain": "AAA",
+      "ligandChain": "AAA",
+      "alt": ".",
+      "occupancy": "1.000",
+      "distance": 3.6965176856062794
+    },
+    {
+      "chain": "EEE",
+      "ligandChain": "EEE",
+      "alt": ".",
+      "occupancy": "1.000",
+      "distance": 5.687745511184548
+    }
+  ],
+  "AF_ser326_lys249_CA_distance": 21.36550502562483,
+  "AF_ser326_plddt": 68.62
+}

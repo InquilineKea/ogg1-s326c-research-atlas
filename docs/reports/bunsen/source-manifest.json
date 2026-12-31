@@ -1,0 +1,62 @@
+{
+  "source": "December 2, 2026 Schr\u00f6dinger/Bunsen OGG1 S326C session; original user-uploaded WebP photographs recovered from the owner\u2019s ChatGPT Library. Original image bytes are retained; reviewed visually and by OCR. The interface visibly says \u201cRan tools with errors.\u201d The screenshots are not independent validation, a successful docking job, or native CSV/PDB/TSX exports. No OGG1-specific native PDF was located in the connected sources. Other NQO1 screenshots from the same session were not included. No private access URLs or user identifiers are included.",
+  "public_transcription": "https://ogg1s326c.wordpress.com/2026/12/02/bunsen-rescue-research-reference-nqo1-p187s-and-ogg1-s326c-selective-dynamical-rescue/",
+  "public_followup": "https://ogg1s326c.wordpress.com/2026/12/04/schrodinger-bunsen-ogg1-mechanism-specific-validation-dec4/",
+  "files": [
+    {
+      "file": "1000091387.webp",
+      "bytes": 121154,
+      "sha256": "92e67c41d7ad740f22b9201bdb07b926780966691700d2dc7d4d08390fc52091",
+      "visible_content": "Session heading, compact pocket and tool-error notice",
+      "class": "Original user-uploaded photograph of Bunsen interface, not a native report or raw numerical output"
+    },
+    {
+      "file": "1000091388.webp",
+      "bytes": 121830,
+      "sha256": "4f1f7fed28ca9c59c13b04b492d63a0fcdfea97fcc60dbd848f6e950b9ece831",
+      "visible_content": "Pocket geometry, peptide/protein prior art",
+      "class": "Original user-uploaded photograph of Bunsen interface, not a native report or raw numerical output"
+    },
+    {
+      "file": "1000091389.webp",
+      "bytes": 132270,
+      "sha256": "ad88586d9242239d848d722abc215d70fcac75efde77aaefc9b42a7ea62aaee3",
+      "visible_content": "Pocket geometry and transition to activator evidence",
+      "class": "Original user-uploaded photograph of Bunsen interface, not a native report or raw numerical output"
+    },
+    {
+      "file": "1000091390.webp",
+      "bytes": 153962,
+      "sha256": "c2a899496d9340a9051e1e9c953d498946913336e6a7af8cd902536c79860f7a",
+      "visible_content": "Activator/ORCA literature list",
+      "class": "Original user-uploaded photograph of Bunsen interface, not a native report or raw numerical output"
+    },
+    {
+      "file": "1000091391.webp",
+      "bytes": 145880,
+      "sha256": "3459525f90c055787117175372aab2d46bff0756425124ac8f9f6a4a05c567f0",
+      "visible_content": "Activator list and start of inhibitor distinction",
+      "class": "Original user-uploaded photograph of Bunsen interface, not a native report or raw numerical output"
+    },
+    {
+      "file": "1000091392.webp",
+      "bytes": 129008,
+      "sha256": "a19a26bcaf19e780bc470a097295aed01a2e4c6447553ace3b5af3dfe8c34095",
+      "visible_content": "Inhibitor discussion and compound grid",
+      "class": "Original user-uploaded photograph of Bunsen interface, not a native report or raw numerical output"
+    },
+    {
+      "file": "1000091393.webp",
+      "bytes": 118448,
+      "sha256": "8ecf59cd55159b13633b8f4e1d0133d610cc3a6d4a029221c8ac153ce93d12cd",
+      "visible_content": "Compound grid, structural viewer reference and proposed next steps",
+      "class": "Original user-uploaded photograph of Bunsen interface, not a native report or raw numerical output"
+    }
+  ],
+  "facsimile_pdf": {
+    "file": "ogg1-bunsen-screenshot-facsimile.pdf",
+    "sha256": "1c837e8e391d8a276a4d35cbc99e04e699f231f536e7457723df1e39ab2b73a4",
+    "pages": 8,
+    "class": "Newly constructed screenshot facsimile, not native vendor PDF"
+  }
+}
