@@ -35,7 +35,7 @@
   {
     "id": "1EBM",
     "title": "CRYSTAL STRUCTURE OF THE HUMAN 8-OXOGUANINE GLYCOSYLASE (HOGG1) BOUND TO A SUBSTRATE OLIGONUCLEOTIDE",
-    "role": "8-oxoG substrate recognition (experimental)",
+    "role": "8-oxoG substrate recognition (K249Q experimental construct)",
     "kind": "experimental",
     "chains": [
       {
@@ -300,7 +300,7 @@
   {
     "id": "9F8U",
     "title": "Structure of the mouse 8-oxoguanine DNA Glycosylase mOGG1 in complex with ligand TH7399",
-    "role": "TH7399 organocatalytic benchmark (experimental)",
+    "role": "TH7399 organocatalytic benchmark (mouse, experimental)",
     "kind": "experimental",
     "chains": [
       {
@@ -365,7 +365,7 @@
   {
     "id": "9F8Z",
     "title": "Structure of the mouse 8-oxoguanine DNA Glycosylase mOGG1 in complex with ligand TH13677",
-    "role": "TH13677 organocatalytic benchmark (experimental)",
+    "role": "TH13677 organocatalytic benchmark (mouse, experimental)",
     "kind": "experimental",
     "chains": [
       {
@@ -430,7 +430,7 @@
   {
     "id": "9HLF",
     "title": "Structure of the mouse 8-oxoguanine DNA Glycosylase mOGG1 in complex with ligand TH14445",
-    "role": "Mouse comparator (experimental; not human)",
+    "role": "TH14445 mouse comparator (experimental)",
     "kind": "experimental",
     "chains": [
       {
